@@ -22,6 +22,8 @@ I'm interested in problems where physics, numerical methods and data meet. That 
 ---
 
 ### Currently
+**Master in Industrial Mathematics at UPM, UC3M, USC, UVigo, UDC**, first year
+
 
 **Research collaborator at GAMOSINOS (Madrid).**
 I take part in BRISAS, a nationally funded project on 3D-printed, functionally graded metamaterials designed to resist and absorb fracture, in collaboration with INTA and UCLM.
