@@ -17,9 +17,7 @@
 
 I'm a physicist from the Complutense University of Madrid, currently doing the Master in Industrial Mathematics (Modelling track) at UPM.
 
-I'm interested in problems where physics, numerical methods and data meet. That means simulating how a system behaves, quantifying how far the simulation can be trusted, and using data to infer what can't be measured directly.
-
-My goal is to apply mathematical modelling to biomedicine.
+I'm interested in problems where physics, numerical methods and data meet. That means simulating how a system behaves, quantifying how far the simulation can be trusted and using data to infer what can't be measured directly.
 
 ---
 
@@ -32,9 +30,6 @@ I take part in BRISAS, a nationally funded project on 3D-printed, functionally g
 - I program in Julia to generate metamaterial architectures and simulate their fracture.
 - Those simulations build the dataset used to train an AI model that designs tailored structures, which is an inverse problem.
 
-**Master in Industrial Mathematics (M2i).**
-Numerical methods for PDEs, modelling in biomedicine, dynamical systems, model reduction, inverse problems and image reconstruction.
-
 **IBM Data Science Professional Certificate.**
 SQL, data visualization and applied machine learning.
 
@@ -45,9 +40,7 @@ SQL, data visualization and applied machine learning.
 #### LegPy
 Monte Carlo simulation of radiation-matter interactions. This was my bachelor's thesis, graded 9.9/10 and published in Docta Complutense.
 
-I extended LegPy, an open-source Python package for photon and electron transport. I added spectral fluence calculation in spherical geometry and automated the computation of kerma and absorbed dose. Results were validated against PENELOPE and Geant4.
-
-Estimating dose from fluence needs roughly two orders of magnitude fewer simulated particles for the same precision. It is relevant to medical physics, for example brachytherapy.
+LegPy is an open-source Python package for photon and electron transport. I added spectral fluence calculation in spherical geometry and automated the computation of kerma and absorbed dose among other functionalities. It is relevant to medical physics, for example brachytherapy.
 
 #### Uncertainty quantification in numerical simulations
 Intensive course at École des Ponts ParisTech (ATHENS programme), grade 18/20. Monte Carlo, sensitivity analysis, risk analysis, inverse problems and data assimilation, implemented in R on real case studies.
@@ -98,7 +91,7 @@ Finite element method, phase-field models, numerical methods for PDEs, ODEs and 
 
 ### Outside of work
 
-I write stories, listen to a lot of indie music and climb whenever I can.
+I write stories, listen to a lot of indie music and play sports whenever I can.
 
 I speak Spanish (native), English (C1) and a bit of Italian (A1).
 
@@ -106,7 +99,7 @@ I speak Spanish (native), English (C1) and a bit of Italian (A1).
 
 ### Get in touch
 
-I'm interested in mathematical modelling for biomedicine, scientific computing, inverse problems and scientific machine learning.
+I'm interested in mathematical modelling for biomedicine, scientific computing and scientific machine learning.
 
 You can write to me at [jarumo245@gmail.com](mailto:jarumo245@gmail.com).
 
