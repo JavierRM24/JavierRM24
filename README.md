@@ -107,7 +107,4 @@ You can write to me at [jarumo245@gmail.com](mailto:jarumo245@gmail.com).
 
 ---
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</div>
+<div align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=JavierRM24&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats"/> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JavierRM24&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/> </div>
